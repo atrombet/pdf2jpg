@@ -108,7 +108,7 @@
         try {
           statusEl.textContent = 'Loading libraries…';
           const [pdfMod, zipMod, saverMod] = await Promise.all([
-            import('https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/+esm'),
+            import('https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs'),
             import('https://cdn.jsdelivr.net/npm/jszip@3.10.1/+esm'),
             import('https://cdn.jsdelivr.net/npm/file-saver@2.0.5/+esm'),
           ]);
